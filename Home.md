@@ -6,6 +6,8 @@ Welcome to the AngularArrows wiki!
 2. 'app.js' links 'ng-app' to application
 3. Create 'ng-controller' in another file
 4. Add 'ng-controller' & 'ng-model' into HTML - this will show the two-way data binding
+4a. (we showed 2 way binding through ng-model, then deleted the ng=model to show the 2 way binding through ng-contoller)
+
 5. Create an AngularJS 'factory' in another JavaScript file and inject '$http' service dependency
 6. Within the factory create a GET request from with accompanying 'ng-filter'
 7. Redo the 'ng-controller' to manipulate the data from the 'factory'
