@@ -1,5 +1,7 @@
 Welcome to the AngularArrows wiki!
 
+**FUNCKY!**
+
 # Learning Goals for AngularArrows Tutorial
 
 1. In HTML file add 'ng-app'
