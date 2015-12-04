@@ -8,6 +8,6 @@
 
 * Angular **services** are generally identified as variables with dollar signs before them, i.e. `$scope` or `$http`.  **Services** are objects with a collection of methods that Angular provides for functionality. For Angular, `$scope` is an object that refers to the application model that enables data coming from a `controller` to act in a similar fashion to `ng-model`.
 
-* A method of `$scope` will be added to the `controller` called `getMovie` where you will assign the value of `$scope.name` to `$scope.movie` and afterwards re-assigning `$scope.movie` to an empty string.
+* A method of `$scope` will be added to the `controller` called `getMovie` where you will assign the value of `$scope.name` to `$scope.movie` and afterwards re-assigning `$scope.movie` to an empty string. Having done so, attach a `ng-submit` to the `<form>` for the `getMovie()` method from `myController`. Attempt to place your favorite movie name into the input field and submit your selection with the button. Notice how the data has changed again to update your `$scope.name` value with the value taken from  `$scope.movie`.
 
 https://github.com/angular/angular.js/wiki/Understanding-Scopes
