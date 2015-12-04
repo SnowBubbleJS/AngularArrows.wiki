@@ -12,6 +12,10 @@
 
 * The same way we created a **controller**, we will be creating a **factory** in **factory.js**. **Factories** are similar to controllers, but are used for persistent data that can be used to pass down to other controllers to manipulate.
 
-* Create a **factory** called `myFactory` to Angular and create its function the `$http` **service** as a parameter. In order to make use of this **service** we have to make it available to the **factory** by using method on the factory called `.$inject`. We will then assign `myFactory.$inject` equivalent to a single element array with the value of `'$http'`.
+* Create a **factory** called `myFactory` to Angular and create its function the `$http` **service** as a parameter. In order to make use of this **service** we have to make it available to the **factory** by using method on the factory called `.$inject`. We will then assign `myFactory.$inject` equivalent to a single element array with a string value of `$http`.
 
-https://github.com/angular/angular.js/wiki/Understanding-Scopes
+* This is a common practice in Angular to provide functionality amongst its toolkit. It is better known as dependency injection. The injection of `$http` allows for Angular to perform AJAX actions with data so the `myFactory` function will declare a function within it named `getMovieInfo` that returns the `$http.get()` to http://www.omdbapi.com/?t=frozen&y=&plot=short&r=json and returns a Promise with `.then()` for success chained with `.catch()` to manage failures in data retrieval.
+
+* The Promise requires callback functions. Create two functions within `getMovieInfo`, one function called **getMovieComplete** that takes in a **response** parameter and returns `response.data`. The other function is called **getMovieFailed** that will take in an **error** parameter and will `console.log(error)`. The `.then()` will be given **getMovieComplete** as a callback and `.catch()` will take **getMovieFailed**.
+
+* Having retrieved the persistent data that we are requesting for the **factory** we must output this data from it for other Angular bits to use by returning an object with a key:value pair `getMovieInfo: getMovieInfo`- the property is referencing the function with the same name that is retrieving the data.
