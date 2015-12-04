@@ -4,17 +4,17 @@ Welcome to the AngularArrows wiki!
 
 # Learning Goals for AngularArrows Tutorial
 
-1. In HTML file add 'ng-app'
-2. 'app.js' links 'ng-app' to application
-3. Create 'ng-controller' in another file
-4. Add 'ng-controller' & 'ng-model' into HTML - this will show the two-way data binding
-4a. (we showed 2 way binding through ng-model, then deleted the ng=model to show the 2 way binding through ng-contoller)
-
-5. Create an AngularJS 'factory' in another JavaScript file and inject '$http' service dependency
-6. Within the factory create a GET request from with accompanying 'ng-filter'
-7. Redo the 'ng-controller' to manipulate the data from the 'factory'
-8. Learn to inject 'ngRoute' as a dependency on the HTML file and 'app.js'
-9. Create 1 partial HTML
-10. Use 'ngRoute' to display partial HTML
+- In HTML file add 'ng-app' to <html>
+- 'app.js' links 'ng-app' to application
+- create 'angular.module' with name 'myApp' with empty injection dependency array as the second parameter
+- create a directive within the HTML file using 'ng-model ='name' with value of {{name}} for a HTML <input> //displays 2 way data binding at the easiest level.
+- Create 'ng-controller' in another file
+- In this ng-controller, we're going to show 2 way data binding as well, but in this ng-controller we need to add a submit button on the html doc so the user can submit their name to the controller. (should talk about $scope or any other services here).
+- Create an AngularJS 'factory' in another JavaScript file and inject '$http' service dependency. This is going to do a get request from the omdbapi.  
+- Because we 
+- In the 'ng-controller', manipulate the data from the 'factory'
+- Learn to inject 'ui-router' as a dependency on the HTML file and 'app.js'
+- Create 1 partial HTML
+- Use 'ui-router' to display partial HTML
 
 * http://www.omdbapi.com/
