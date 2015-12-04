@@ -25,3 +25,5 @@
 * Afterward in the `$scope.getMovie` function, we are going to re-assign `$scope.name` to our freshly created variable. Here we've done a little bit of digging into the JSON data object that is returning for you so set `$scope.name` equal to `movieData.$$state.value.Year`.
 
 * Notice that the functionality of our application has changed. Instead our form submission with our user input used to bind our selection, but it will now do an AJAX request to retrieve persistent data from our **factory** to retrieve the release year of the Disney movie, "Frozen".
+
+* You may have discovered a big ugly box that doesn't work on our application page. Well, we're going to fill that up with a partial HTML. Angular makes great use of partial HTML in its single-page application environment so in the **partial.html** we'll make another data reference to `name` from out controller. However, the partial still doesn't work because
