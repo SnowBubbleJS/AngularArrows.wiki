@@ -26,4 +26,11 @@
 
 * Notice that the functionality of our application has changed. Instead our form submission with our user input used to bind our selection, but it will now do an AJAX request to retrieve persistent data from our **factory** to retrieve the release year of the Disney movie, "Frozen".
 
-* You may have discovered a big ugly box that doesn't work on our application page. Well, we're going to fill that up with a partial HTML. Angular makes great use of partial HTML in its single-page application environment so in the **partial.html** we'll make another data reference to `name` from out controller. However, the partial still doesn't work because
+* You may have discovered a big ugly box that doesn't work on our application page. Well, we're going to fill that up with a partial HTML. Angular makes great use of partial HTML in its single-page application environment so in the **partial.html** we'll make another data reference to `name` from out controller. However, the partial still doesn't work because we are going to require a routing tool to deliver this page. We'll be using **ui-router** to do so and in the same way we will inject this as a dependency to the application itself.
+
+* Where `myApp` was originally defined in **app.js** lies an empty array as a parameter and here is where we will be injecting `'ui-router'`. Following the module function, a `.config()` function is chained to reference a function called `configFunction` that we will be creating in the same file.
+
+* `configFunction` will make use of `ui-router` to display our partial HTML. Declare the function passing it two parameters `$stateProvider, $urlRouteProvider`. Inside the function use the `$stateProvider.state()` method, it acts similarly to HTTP request using two parameters to configure it - the first that gives it a name and the second an object that determines the configuration of the route. Assign the first parameter as a string `name` and within the object parameter: `url: "/test", templateUrl: "./partial.html", controller: "myController"`.
+
+* Check out your partial HTML in the output! You're on your way to becoming a sharp Angular master.
+
