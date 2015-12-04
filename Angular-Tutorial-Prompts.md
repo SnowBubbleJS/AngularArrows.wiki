@@ -18,4 +18,10 @@
 
 * The Promise requires callback functions. Create two functions within `getMovieInfo`, one function called **getMovieComplete** that takes in a **response** parameter and returns `response.data`. The other function is called **getMovieFailed** that will take in an **error** parameter and will `console.log(error)`. The `.then()` will be given **getMovieComplete** as a callback and `.catch()` will take **getMovieFailed**.
 
-* Having retrieved the persistent data that we are requesting for the **factory** we must output this data from it for other Angular bits to use by returning an object with a key:value pair `getMovieInfo: getMovieInfo`- the property is referencing the function with the same name that is retrieving the data.
+* Having retrieved the persistent data that we are requesting for the **factory** we must output this data from it for other Angular bits to use by returning an object with a key:value pair `getMovieInfo: getMovieInfo` - the property is referencing the function with the same name that is retrieving the data.
+
+* Now with the creation of the **factory** we will be modifying **myController** to update your name with some movie data instead. In order to use the **myFactory** in the **myController** we have to insert it as an additional parameter for its function. We are going to retrieve year of our movie query so to display it create a variable, **movieData**,  that is equal to the factory method we made, **getMovieInfo**.
+
+* Afterward in the `$scope.getMovie` function, we are going to re-assign `$scope.name` to our freshly created variable. Here we've done a little bit of digging into the JSON data object that is returning for you so set `$scope.name` equal to `movieData.$$state.value.Year`.
+
+* Notice that the functionality of our application has changed. Instead our form submission with our user input used to bind our selection, but it will now do an AJAX request to retrieve persistent data from our **factory** to retrieve the release year of the Disney movie, "Frozen".
