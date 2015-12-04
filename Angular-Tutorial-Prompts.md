@@ -2,12 +2,12 @@
 
 * The application is a JavaScript file so in our **app.js** editor we provided you will with starter code so we can understand Angular's two-way data binding and as an example we will explore Angular `models`. In the `<body>`, create an attribute of `ng-model` with a value of `movie` at the first `<input>` of the `<form>` in the `<body>` of the document.
 
-*Angular references data with a particular syntax, `{{DATA_REFERENCE}}` (double curly braces). This displays the content declared within Angular attribute also known as **directives**. Directives are identified in the HTML document with the `ng-`. Beneath the `<input>` create a data reference to the value of the `ng-model`. Test drive the output in the view and type a few characters in the input field and see what shows up. Characters should be reflecting what you type and this is one of the most simplest models for exhibiting Angular two-way binding.
+* Angular references data with a particular syntax, `{{DATA_REFERENCE}}` (double curly braces). This displays the content declared within Angular attribute also known as **directives**. Directives are identified in the HTML document with the `ng-`. Beneath the `<input>` create a data reference to the value of the `ng-model`. Test drive the output in the view and type a few characters in the input field and see what shows up. Characters should be reflecting what you type and this is one of the most simplest models for exhibiting Angular two-way binding.
 
 * Following the [coding style](https://github.com/johnpapa/angular-styleguide) when creating a `module` in the **app.js**, we will be making another example of two-way data binding by the use of a different **directive** called `ng-controller` instead of using `ng-model`. In your `controller` called `myController` in the **controller.js** file, the `myController` function will be declared. Have your function reference `$scope` and set a property of it called `name` equal to your name.
 
 * Angular **services** are generally identified as variables with dollar signs before them, i.e. `$scope` or `$http`.  **Services** are objects with a collection of methods that Angular provides for functionality. For Angular, `$scope` is an object that refers to the application model that enables data coming from a `controller` to act in a similar fashion to `ng-model`.
 
-* A method of `$scope` will be added to the `controller` called `getMovie` where you will assign the value of `$scope.name` to `$scope.movie`.
+* A method of `$scope` will be added to the `controller` called `getMovie` where you will assign the value of `$scope.name` to `$scope.movie` and afterwards re-assigning `$scope.movie` to an empty string.
 
 https://github.com/angular/angular.js/wiki/Understanding-Scopes
